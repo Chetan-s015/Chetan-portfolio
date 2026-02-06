@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About • Chetan Suryawanshi</title>
+  <meta name="description" content="About Chetan Suryawanshi - AWS & Linux learner, 2024 passout." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <span class="brand-dot"></span>
+        <span class="brand-text">Chetan<span class="muted">.</span></span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link active" href="about.html">About</a>
+        <a class="nav-link" href="aws-ec2.html">AWS / EC2</a>
+        <a class="nav-link" href="linux.html">Linux</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+      </nav>
+
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+      <a href="index.html" class="m-link">Home</a>
+      <a href="about.html" class="m-link">About</a>
+      <a href="aws-ec2.html" class="m-link">AWS / EC2</a>
+      <a href="linux.html" class="m-link">Linux</a>
+      <a href="contact.html" class="m-link">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="crumb muted">Home / About</div>
+        <h1>About me</h1>
+        <p class="lead">
+          I’m a 2024 passout and currently focusing on AWS Cloud fundamentals and Linux.
+          I like learning through hands-on practice and building small projects.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid-2">
+          <article class="card">
+            <h2 class="h3">My current focus</h2>
+            <ul class="clean">
+              <li><span class="tick">✓</span> AWS basics: Regions, AZs, IAM (basics), EC2, EBS</li>
+              <li><span class="tick">✓</span> EC2: launch, connect (SSH), security groups, key pairs</li>
+              <li><span class="tick">✓</span> Linux: users, permissions, packages, systemctl</li>
+              <li><span class="tick">✓</span> GitHub: repo, commits, GitHub Pages hosting</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h2 class="h3">What I’m building next</h2>
+            <div class="timeline">
+              <div class="t-item">
+                <div class="t-dot"></div>
+                <div>
+                  <div class="t-title">Project 1</div>
+                  <div class="muted">Host a static website on EC2 using Nginx</div>
+                </div>
+              </div>
+              <div class="t-item">
+                <div class="t-dot"></div>
+                <div>
+                  <div class="t-title">Project 2</div>
+                  <div class="muted">S3 static website hosting + CloudFront (CDN)</div>
+                </div>
+              </div>
+              <div class="t-item">
+                <div class="t-dot"></div>
+                <div>
+                  <div class="t-title">Project 3</div>
+                  <div class="muted">Basic IAM best practices (MFA, least privilege)</div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="spacer"></div>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="kicker">Strength</div>
+            <h3>Clear learning</h3>
+            <p>I learn step-by-step and write notes in simple language for revision.</p>
+          </article>
+
+          <article class="card">
+            <div class="kicker">Strength</div>
+            <h3>Hands-on practice</h3>
+            <p>I prefer doing practical tasks instead of only watching videos.</p>
+          </article>
+
+          <article class="card">
+            <div class="kicker">Strength</div>
+            <h3>Consistency</h3>
+            <p>I study daily and keep improving my skills for cloud roles.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <h3>Want to see my AWS page?</h3>
+            <p class="muted">It contains EC2 learning points and a mini roadmap.</p>
+          </div>
+          <a class="btn primary" href="aws-ec2.html">Go to AWS / EC2</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand">Chetan Suryawanshi</div>
+        <div class="muted">AWS • EC2 • Linux • GitHub Pages</div>
+      </div>
+      <div class="footer-links">
+        <a href="about.html">About</a>
+        <a href="aws-ec2.html">AWS</a>
+        <a href="linux.html">Linux</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+    <div class="container footer-bottom muted">
+      © <span id="year"></span> Chetan Suryawanshi
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

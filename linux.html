@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Linux • Chetan Suryawanshi</title>
+  <meta name="description" content="Linux learning notes by Chetan Suryawanshi." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <span class="brand-dot"></span>
+        <span class="brand-text">Chetan<span class="muted">.</span></span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="about.html">About</a>
+        <a class="nav-link" href="aws-ec2.html">AWS / EC2</a>
+        <a class="nav-link active" href="linux.html">Linux</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+      </nav>
+
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+      <a href="index.html" class="m-link">Home</a>
+      <a href="about.html" class="m-link">About</a>
+      <a href="aws-ec2.html" class="m-link">AWS / EC2</a>
+      <a href="linux.html" class="m-link">Linux</a>
+      <a href="contact.html" class="m-link">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="crumb muted">Home / Linux</div>
+        <h1>Linux</h1>
+        <p class="lead">
+          Commands and concepts I know — focused on real-world server work.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Core skills</h2>
+          <p>These are the Linux topics I practice regularly.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="kicker">Files</div>
+            <h3>Navigation</h3>
+            <p>pwd, ls, cd, mkdir, rm, cp, mv, cat, less, head, tail</p>
+          </article>
+
+          <article class="card">
+            <div class="kicker">Users</div>
+            <h3>User management</h3>
+            <p>useradd, passwd, usermod, groups, sudo, /etc/passwd</p>
+          </article>
+
+          <article class="card">
+            <div class="kicker">Packages</div>
+            <h3>Package install</h3>
+            <p>yum / dnf, apt, update, install, remove, search</p>
+          </article>
+        </div>
+
+        <div class="spacer"></div>
+
+        <div class="grid-2">
+          <article class="card">
+            <h2 class="h3">Permissions (Example)</h2>
+            <p class="muted">This is a very common interview topic.</p>
+            <div class="codeblock">
+<pre><code># Check file permissions
+ls -l
+
+# Change permission
+chmod 755 file.sh
+chmod 644 notes.txt
+
+# Change owner
+sudo chown ec2-user:ec2-user myfile.txt</code></pre>
+            </div>
+          </article>
+
+          <article class="card">
+            <h2 class="h3">Services</h2>
+            <p class="muted">systemctl is used to manage services.</p>
+            <div class="codeblock">
+<pre><code># Start/stop service
+sudo systemctl start nginx
+sudo systemctl stop nginx
+
+# Enable at boot
+sudo systemctl enable nginx
+
+# Check status
+sudo systemctl status nginx</code></pre>
+            </div>
+          </article>
+        </div>
+
+        <div class="spacer"></div>
+
+        <article class="card">
+          <h2 class="h3">Useful commands list</h2>
+          <div class="chips">
+            <span class="chip">grep</span>
+            <span class="chip">find</span>
+            <span class="chip">tar</span>
+            <span class="chip">zip</span>
+            <span class="chip">scp</span>
+            <span class="chip">ssh</span>
+            <span class="chip">curl</span>
+            <span class="chip">wget</span>
+            <span class="chip">top</span>
+            <span class="chip">df -h</span>
+            <span class="chip">du -sh</span>
+            <span class="chip">journalctl</span>
+            <span class="chip">crontab</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <h3>Want to contact me?</h3>
+            <p class="muted">I can share my GitHub and project updates.</p>
+          </div>
+          <a class="btn primary" href="contact.html">Go to Contact</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand">Chetan Suryawanshi</div>
+        <div class="muted">AWS • EC2 • Linux • GitHub Pages</div>
+      </div>
+      <div class="footer-links">
+        <a href="about.html">About</a>
+        <a href="aws-ec2.html">AWS</a>
+        <a href="linux.html">Linux</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+    <div class="container footer-bottom muted">
+      © <span id="year"></span> Chetan Suryawanshi
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

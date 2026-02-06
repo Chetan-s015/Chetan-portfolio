@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact • Chetan Suryawanshi</title>
+  <meta name="description" content="Contact Chetan Suryawanshi - AWS & Linux learner." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <span class="brand-dot"></span>
+        <span class="brand-text">Chetan<span class="muted">.</span></span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="about.html">About</a>
+        <a class="nav-link" href="aws-ec2.html">AWS / EC2</a>
+        <a class="nav-link" href="linux.html">Linux</a>
+        <a class="nav-link active" href="contact.html">Contact</a>
+      </nav>
+
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+      <a href="index.html" class="m-link">Home</a>
+      <a href="about.html" class="m-link">About</a>
+      <a href="aws-ec2.html" class="m-link">AWS / EC2</a>
+      <a href="linux.html" class="m-link">Linux</a>
+      <a href="contact.html" class="m-link">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="crumb muted">Home / Contact</div>
+        <h1>Contact</h1>
+        <p class="lead">
+          Want to connect? Send me a message. I’m open to fresher roles in Cloud / DevOps.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid-2">
+          <article class="card">
+            <h2 class="h3">My details</h2>
+            <div class="contact-list">
+              <div class="c-row">
+                <div class="c-label">Name</div>
+                <div class="c-value">Chetan Suryawanshi</div>
+              </div>
+              <div class="c-row">
+                <div class="c-label">Role</div>
+                <div class="c-value">AWS / Linux (Fresher)</div>
+              </div>
+              <div class="c-row">
+                <div class="c-label">Location</div>
+                <div class="c-value">India</div>
+              </div>
+              <div class="c-row">
+                <div class="c-label">Email</div>
+                <div class="c-value muted">Add your email here</div>
+              </div>
+              <div class="c-row">
+                <div class="c-label">LinkedIn</div>
+                <div class="c-value muted">Add your LinkedIn profile link</div>
+              </div>
+              <div class="c-row">
+                <div class="c-label">GitHub</div>
+                <div class="c-value muted">Add your GitHub profile link</div>
+              </div>
+            </div>
+
+            <div class="divider"></div>
+
+            <p class="muted small">
+              Tip: You can update these details anytime. For LinkedIn post, add your real email + GitHub link.
+            </p>
+          </article>
+
+          <article class="card">
+            <h2 class="h3">Send a message (demo)</h2>
+            <p class="muted small">
+              GitHub Pages is static, so this form is for UI only.
+              If you want, I can connect it with Google Forms.
+            </p>
+
+            <form class="form" onsubmit="return false;">
+              <label class="field">
+                <span>Full name</span>
+                <input type="text" placeholder="Your name" />
+              </label>
+
+              <label class="field">
+                <span>Email</span>
+                <input type="email" placeholder="your@email.com" />
+              </label>
+
+              <label class="field">
+                <span>Message</span>
+                <textarea rows="5" placeholder="Write your message..."></textarea>
+              </label>
+
+              <button class="btn primary" type="submit">Send message</button>
+            </form>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <h3>Ready to publish on GitHub Pages?</h3>
+            <p class="muted">Upload all files and enable Pages from Settings.</p>
+          </div>
+          <a class="btn primary" href="index.html">Back to Home</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand">Chetan Suryawanshi</div>
+        <div class="muted">AWS • EC2 • Linux • GitHub Pages</div>
+      </div>
+      <div class="footer-links">
+        <a href="about.html">About</a>
+        <a href="aws-ec2.html">AWS</a>
+        <a href="linux.html">Linux</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+    <div class="container footer-bottom muted">
+      © <span id="year"></span> Chetan Suryawanshi
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

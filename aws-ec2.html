@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AWS / EC2 • Chetan Suryawanshi</title>
+  <meta name="description" content="AWS EC2 learning notes and practical steps by Chetan Suryawanshi." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <span class="brand-dot"></span>
+        <span class="brand-text">Chetan<span class="muted">.</span></span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="about.html">About</a>
+        <a class="nav-link active" href="aws-ec2.html">AWS / EC2</a>
+        <a class="nav-link" href="linux.html">Linux</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+      </nav>
+
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+      <a href="index.html" class="m-link">Home</a>
+      <a href="about.html" class="m-link">About</a>
+      <a href="aws-ec2.html" class="m-link">AWS / EC2</a>
+      <a href="linux.html" class="m-link">Linux</a>
+      <a href="contact.html" class="m-link">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="crumb muted">Home / AWS</div>
+        <h1>AWS / EC2</h1>
+        <p class="lead">
+          My learning notes about AWS and EC2 — explained in simple language with practical steps.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>What I know (EC2)</h2>
+          <p>Core concepts I practiced and can explain in interviews.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="kicker">EC2 Basics</div>
+            <h3>Launch & Connect</h3>
+            <p>AMI, instance type, key pair, security group, SSH connection.</p>
+          </article>
+
+          <article class="card">
+            <div class="kicker">Networking</div>
+            <h3>Security Groups</h3>
+            <p>Inbound/outbound rules, allowing SSH (22) and HTTP (80) safely.</p>
+          </article>
+
+          <article class="card">
+            <div class="kicker">Storage</div>
+            <h3>EBS Basics</h3>
+            <p>Volume attach, size, snapshots (basic idea), persistence.</p>
+          </article>
+        </div>
+
+        <div class="spacer"></div>
+
+        <div class="grid-2">
+          <article class="card">
+            <h2 class="h3">Mini project: Host static website on EC2</h2>
+            <ol class="steps">
+              <li><span class="step-num">1</span> Launch EC2 (Amazon Linux 2 / AL2023)</li>
+              <li><span class="step-num">2</span> Create key pair (.pem) and download</li>
+              <li><span class="step-num">3</span> Security group: allow 22 (your IP), 80 (0.0.0.0/0)</li>
+              <li><span class="step-num">4</span> Connect via SSH</li>
+              <li><span class="step-num">5</span> Install Nginx and start service</li>
+              <li><span class="step-num">6</span> Upload your website files into /usr/share/nginx/html</li>
+            </ol>
+          </article>
+
+          <article class="card">
+            <h2 class="h3">Commands I used</h2>
+            <div class="codeblock">
+<pre><code># Update packages
+sudo yum update -y
+
+# Install nginx
+sudo yum install nginx -y
+
+# Start nginx
+sudo systemctl start nginx
+sudo systemctl enable nginx
+
+# Copy website files
+sudo cp -r * /usr/share/nginx/html/
+
+# Check status
+sudo systemctl status nginx</code></pre>
+            </div>
+            <p class="muted small">
+              Note: On Amazon Linux 2023 you may use <b>dnf</b> instead of yum.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <h3>Want to see my Linux page?</h3>
+            <p class="muted">It contains real commands and permission examples.</p>
+          </div>
+          <a class="btn primary" href="linux.html">Go to Linux</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand">Chetan Suryawanshi</div>
+        <div class="muted">AWS • EC2 • Linux • GitHub Pages</div>
+      </div>
+      <div class="footer-links">
+        <a href="about.html">About</a>
+        <a href="aws-ec2.html">AWS</a>
+        <a href="linux.html">Linux</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+    <div class="container footer-bottom muted">
+      © <span id="year"></span> Chetan Suryawanshi
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
